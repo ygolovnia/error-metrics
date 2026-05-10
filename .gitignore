@@ -1,0 +1,29 @@
+# Go build artifacts
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Binary outputs
+get-api-errors
+
+# Logs and temporary files
+*.log
+*.tmp
+*.out
+*.err
+*.txt
+*.Zone.Identifier
+
+# VS Code workspace settings
+.vscode/
+
+# macOS files
+.DS_Store
+
+# Editor swap files
+*~
+*.swp
+*.swo
